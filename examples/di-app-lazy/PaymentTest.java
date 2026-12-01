@@ -1,4 +1,4 @@
-import io.github.daboombastik.di.Named;
+import io.github.daboombastik.di.Annotations.Named;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;

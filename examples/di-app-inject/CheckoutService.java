@@ -1,4 +1,4 @@
-import io.github.daboombastik.di.Inject;
+import io.github.daboombastik.di.Annotations.Inject;
 
 import java.math.BigDecimal;
 import java.util.Map;

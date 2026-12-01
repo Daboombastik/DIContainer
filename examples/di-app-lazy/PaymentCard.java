@@ -1,5 +1,5 @@
-import io.github.daboombastik.di.Named;
-import io.github.daboombastik.di.Value;
+import io.github.daboombastik.di.Annotations.Named;
+import io.github.daboombastik.di.Annotations.Value;
 
 import java.math.BigDecimal;
 import java.time.Duration;

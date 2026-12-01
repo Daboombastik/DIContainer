@@ -1,4 +1,4 @@
-import io.github.daboombastik.di.Value;
+import io.github.daboombastik.di.Annotations.Value;
 
 import java.util.Map;
 

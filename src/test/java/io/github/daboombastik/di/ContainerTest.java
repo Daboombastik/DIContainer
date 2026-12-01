@@ -1,5 +1,9 @@
 package io.github.daboombastik.di;
 
+import io.github.daboombastik.di.Annotations.Env;
+import io.github.daboombastik.di.Annotations.Inject;
+import io.github.daboombastik.di.Annotations.Named;
+import io.github.daboombastik.di.Annotations.Value;
 import org.junit.jupiter.api.Test;
 
 import java.io.IOException;

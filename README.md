@@ -29,8 +29,14 @@ try (Container container = new Container()
 builds them from their constructors.
 
 Java 21+, no runtime dependencies, JPMS module `io.github.daboombastik.di`.
-Everything lives in package `io.github.daboombastik.di`: `Container` and four annotations,
-`@Inject`, `@Named`, `@Value`, `@Env`.
+Two classes in package `io.github.daboombastik.di`: `Container`, used by `main`, and `Annotations`, used by
+business code. `Annotations` holds the four annotations, `@Inject`, `@Named`, `@Value` and `@Env`:
+
+```java
+import io.github.daboombastik.di.Annotations.Named;
+import io.github.daboombastik.di.Annotations.Value;
+// or all four: import io.github.daboombastik.di.Annotations.*;
+```
 
 ## Contents
 
